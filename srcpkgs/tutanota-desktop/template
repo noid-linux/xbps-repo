@@ -1,6 +1,6 @@
 # Template file for 'tutanota-desktop'
 pkgname=tutanota-desktop
-version=371.261123.0
+version=373.261126.0
 revision=1
 archs="x86_64"
 short_desc="The desktop client for Tutanota, the secure e-mail service."
@@ -9,7 +9,7 @@ license="GPL-3.0-only"
 homepage="https://tuta.com/"
 changelog="https://github.com/tutao/tutanota/releases"
 distfiles="https://github.com/tutao/tutanota/releases/download/tutanota-desktop-release-${version}/tutanota-desktop-${version}-unpacked-linux.tar.gz"
-checksum=53d7ea6e2ce493d16014acf9b16b481a8ec5085f9fb63231e73a2f14c1ef55a7
+checksum=5ba83724197a55ca88cb0015ade7ab389cb4ddcfd27f83f1cb66fa7829ec728d
 
 do_install() {
 	vmkdir usr/lib/tutanota-desktop
