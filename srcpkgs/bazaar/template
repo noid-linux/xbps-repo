@@ -1,6 +1,6 @@
 # Template file for 'bazaar'
 pkgname=bazaar
-version=0.10.0
+version=0.10.1
 revision=1
 archs="x86_64"
 build_style=meson
@@ -20,7 +20,7 @@ license="GPL-3.0-or-later"
 homepage="https://usebazaar.org/"
 changelog="https://gitlab.gnome.org/World/bazaar/-/releases"
 distfiles="https://gitlab.gnome.org/World/bazaar/-/archive/v${version}/bazaar-v${version}.tar.gz"
-checksum=b9cf58fd9f01045324f33ce710b11e72998f3272e9c1721bca3ae953060d51a5
+checksum=ff41ef89dbf00bc8a4d10b3070eb515b8880f157ad83035aea347d840addba9b
 
 post_install() {
 	rm ${DESTDIR}/usr/bin/bge-demo
