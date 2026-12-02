@@ -172,7 +172,7 @@ jobs:
         with:
           files: /home/runner/release/*
           tag_name: latest
-          name: Legacy Build
+          name: ⚠️Legacy Build⚠️
           body: |
             > [!CAUTION]
             > **Migration notice:** Packages are now built and published from a new build pipeline at [noid-linux/noid-packages][noid-packages]. Follow these [instructions][migration-instructions] to migrate to the new pool. The old one will keep receiving less frequent updates than usual until late December 2026, and will be fully deprecated in 2027.
