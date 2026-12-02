@@ -1,37 +1,24 @@
-Noid Updates for 2026-12-01 12:48 UTC
+Noid Updates for 2026-12-02 18:57 UTC
 =====================================
 
 Naz <ndpm13@ch-naseem.com>
 --------------------------
 
-blockbench-5.2.2 -> blockbench-5.2.3
-blockbench-5.2.2 -> blockbench-5.2.4
+brave-browser-1.100.59 -> brave-browser-1.100.62
+azahar-2126.2 -> azahar-2127.0
+azahar-2126.2 -> azahar-2127.0.1
+azahar-2126.2 -> azahar-2127.1
+brave-1.100.59 -> brave-1.100.62
 bitwarden-desktop-2026.10.4 -> bitwarden-desktop-2026.11.0
-bun-1.4.4 -> bun-1.4.5
+brave-origin-1.100.59 -> brave-origin-1.100.62
+drawio-desktop-32.7.4 -> drawio-desktop-32.7.7
+drawio-desktop-32.7.4 -> drawio-desktop-32.7.10
+grayjay-20 -> grayjay-21
+grayjay-20 -> grayjay-22
 cryptomator-1.19.2 -> cryptomator-1.19.3
 cryptomator-1.19.2 -> cryptomator-1.19.4
 cryptomator-1.19.2 -> cryptomator-1.19.5
 cryptomator-1.19.2 -> cryptomator-1.19.6
 cryptomator-1.19.2 -> cryptomator-1.19.7
-drawio-desktop-32.7.4 -> drawio-desktop-32.7.7
-drawio-desktop-32.7.4 -> drawio-desktop-32.7.10
-floorp-12.21.2 -> floorp-12.21.3
-proton-vpn-gtk-app-4.19.1 -> proton-vpn-gtk-app-4.20.0
-tutanota-desktop-371.261123.0 -> tutanota-desktop-373.261126.0
-sway-scroll-1.12.21 -> sway-scroll-1.12.22
-ungoogled-chromium-156.0.8078.79-1 -> ungoogled-chromium-157.0.8103.38-1
-ungoogled-chromium-156.0.8078.79-1 -> ungoogled-chromium-157.0.8103.50-1
-ungoogled-chromium-156.0.8078.79-1 -> ungoogled-chromium-157.0.8103.78-1
-ungoogled-chromium-156.0.8078.79-1 -> ungoogled-chromium-158.0.8127.36-1
-ungoogled-chromium-156.0.8078.79-1 -> ungoogled-chromium-158.0.8127.88-1
-zen-browser-1.24.3b -> zen-browser-1.25b
-azahar-2126.2 -> azahar-2127.0
-azahar-2126.2 -> azahar-2127.0.1
-azahar-2126.2 -> azahar-2127.1
-grayjay-20 -> grayjay-21
-python3-proton-vpn-api-core-6.1.2 -> python3-proton-vpn-api-core-6.2.0
-
-Orphaned <orphan@voidlinux.org>
--------------------------------
-
-discord-1.0.171 -> discord-1.0.172
+go-task-3.54.0 -> go-task-3.55.0
+ungoogled-chromium-158.0.8127.88-1 -> ungoogled-chromium-158.0.8127.107-1
