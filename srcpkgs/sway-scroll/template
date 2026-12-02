@@ -1,6 +1,6 @@
 # Template file for 'sway-scroll'
 pkgname=sway-scroll
-version=1.12.21
+version=1.12.22
 revision=1
 archs="x86_64"
 build_style=meson
@@ -16,7 +16,7 @@ license="MIT"
 homepage="https://github.com/dawsers/scroll/"
 changelog="https://github.com/dawsers/scroll/releases/"
 distfiles="https://github.com/dawsers/scroll/archive/refs/tags/${version}.tar.gz"
-checksum=83ba9433282bfe41b4909c4b62ef4c2e757a0ac792c301eccfbb1dd5902b6903
+checksum=0143a3db874d0b99bc94fa284b0ea9ea5005027e8286e8dab140c459b9c17642
 
 post_install() {
 	vlicense LICENSE

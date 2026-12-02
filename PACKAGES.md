@@ -77,7 +77,7 @@
 | sbm-rs                           | 0.1.0           | ✅       |
 | slack-desktop                    | 4.53.283        | ❌       |
 | spotify                          | 1.3.8           | ❌       |
-| sway-scroll                      | 1.12.21         | ✅       |
+| sway-scroll                      | 1.12.22         | ✅       |
 | tenacity                         | 1.3.5           | ✅       |
 | themix                           | 1.15.1          | ✅       |
 | thorium-browser-avx2             | 138.0.7204.303  | ❌       |
