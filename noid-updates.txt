@@ -1,24 +1,30 @@
-Noid Updates for 2026-12-02 18:57 UTC
+Noid Updates for 2026-12-03 22:39 UTC
 =====================================
 
 Naz <ndpm13@ch-naseem.com>
 --------------------------
 
 brave-browser-1.100.59 -> brave-browser-1.100.62
+bitwarden-desktop-2026.10.4 -> bitwarden-desktop-2026.11.0
 azahar-2126.2 -> azahar-2127.0
 azahar-2126.2 -> azahar-2127.0.1
 azahar-2126.2 -> azahar-2127.1
-brave-1.100.59 -> brave-1.100.62
-bitwarden-desktop-2026.10.4 -> bitwarden-desktop-2026.11.0
-brave-origin-1.100.59 -> brave-origin-1.100.62
+beeper-4.3.352 -> beeper-4.3.386
 drawio-desktop-32.7.4 -> drawio-desktop-32.7.7
 drawio-desktop-32.7.4 -> drawio-desktop-32.7.10
+drawio-desktop-32.7.4 -> drawio-desktop-32.8.0
+brave-1.100.59 -> brave-1.100.62
+helium-browser-0.22.5.1 -> helium-browser-0.22.6.1
 grayjay-20 -> grayjay-21
 grayjay-20 -> grayjay-22
+grayjay-20 -> grayjay-23
+grayjay-20 -> grayjay-24
+grayjay-20 -> grayjay-25
+ungoogled-chromium-158.0.8127.88-1 -> ungoogled-chromium-158.0.8127.107-1
+go-task-3.54.0 -> go-task-3.55.0
+brave-origin-1.100.59 -> brave-origin-1.100.62
 cryptomator-1.19.2 -> cryptomator-1.19.3
 cryptomator-1.19.2 -> cryptomator-1.19.4
 cryptomator-1.19.2 -> cryptomator-1.19.5
 cryptomator-1.19.2 -> cryptomator-1.19.6
 cryptomator-1.19.2 -> cryptomator-1.19.7
-go-task-3.54.0 -> go-task-3.55.0
-ungoogled-chromium-158.0.8127.88-1 -> ungoogled-chromium-158.0.8127.107-1
