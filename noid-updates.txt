@@ -1,34 +1,19 @@
-Noid Updates for 2026-12-05 04:59 UTC
+Noid Updates for 2026-12-06 04:40 UTC
 =====================================
 
 Naz <ndpm13@ch-naseem.com>
 --------------------------
 
-brave-browser-1.100.59 -> brave-browser-1.100.62
-brave-origin-1.100.59 -> brave-origin-1.100.62
+azahar-2126.2 -> azahar-2127.0
+azahar-2126.2 -> azahar-2127.0.1
+azahar-2126.2 -> azahar-2127.1
 cryptomator-1.19.2 -> cryptomator-1.19.3
 cryptomator-1.19.2 -> cryptomator-1.19.4
 cryptomator-1.19.2 -> cryptomator-1.19.5
 cryptomator-1.19.2 -> cryptomator-1.19.6
 cryptomator-1.19.2 -> cryptomator-1.19.7
+bottles-67.7 -> bottles-67.8
+bottles-67.7 -> bottles-67.9
+bottles-67.7 -> bottles-67.10
 azaharplus-2126.2.A -> azaharplus-2127.1.A
-bitwarden-desktop-2026.10.4 -> bitwarden-desktop-2026.11.0
-azahar-2126.2 -> azahar-2127.0
-azahar-2126.2 -> azahar-2127.0.1
-azahar-2126.2 -> azahar-2127.1
-beeper-4.3.352 -> beeper-4.3.386
 go-task-3.54.0 -> go-task-3.55.0
-brave-1.100.59 -> brave-1.100.62
-drawio-desktop-32.7.4 -> drawio-desktop-32.7.7
-drawio-desktop-32.7.4 -> drawio-desktop-32.7.10
-drawio-desktop-32.7.4 -> drawio-desktop-32.8.0
-tutanota-desktop-373.261126.0 -> tutanota-desktop-375.261202.1
-helium-browser-0.22.5.1 -> helium-browser-0.22.6.1
-helium-browser-0.22.5.1 -> helium-browser-0.22.7.1
-grayjay-20 -> grayjay-21
-grayjay-20 -> grayjay-22
-grayjay-20 -> grayjay-23
-grayjay-20 -> grayjay-24
-grayjay-20 -> grayjay-25
-rustdesk-1.5.3 -> rustdesk-1.5.4
-ungoogled-chromium-158.0.8127.88-1 -> ungoogled-chromium-158.0.8127.107-1
