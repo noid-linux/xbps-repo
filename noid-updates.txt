@@ -1,19 +1,21 @@
-Noid Updates for 2026-12-06 04:40 UTC
+Noid Updates for 2026-12-07 04:58 UTC
 =====================================
 
 Naz <ndpm13@ch-naseem.com>
 --------------------------
 
+azaharplus-2126.2.A -> azaharplus-2127.1.A
 azahar-2126.2 -> azahar-2127.0
 azahar-2126.2 -> azahar-2127.0.1
 azahar-2126.2 -> azahar-2127.1
+drawio-desktop-32.8.0 -> drawio-desktop-32.8.2
+bottles-67.7 -> bottles-67.8
+bottles-67.7 -> bottles-67.9
+bottles-67.7 -> bottles-67.10
+bottles-67.7 -> bottles-67.11
 cryptomator-1.19.2 -> cryptomator-1.19.3
 cryptomator-1.19.2 -> cryptomator-1.19.4
 cryptomator-1.19.2 -> cryptomator-1.19.5
 cryptomator-1.19.2 -> cryptomator-1.19.6
 cryptomator-1.19.2 -> cryptomator-1.19.7
-bottles-67.7 -> bottles-67.8
-bottles-67.7 -> bottles-67.9
-bottles-67.7 -> bottles-67.10
-azaharplus-2126.2.A -> azaharplus-2127.1.A
 go-task-3.54.0 -> go-task-3.55.0
