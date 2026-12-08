@@ -1,14 +1,21 @@
-Noid Updates for 2026-12-07 04:58 UTC
+Noid Updates for 2026-12-08 08:54 UTC
 =====================================
+
+Bnyro <bnyro@tutanota.com>
+--------------------------
+
+android-studio-2026.2.2.11 -> android-studio-2026.2.3.6
 
 Naz <ndpm13@ch-naseem.com>
 --------------------------
 
 azaharplus-2126.2.A -> azaharplus-2127.1.A
+cinny-desktop-4.12.8 -> cinny-desktop-5.0.0
+cinny-desktop-4.12.8 -> cinny-desktop-5.0.1
+drawio-desktop-32.8.0 -> drawio-desktop-32.8.2
 azahar-2126.2 -> azahar-2127.0
 azahar-2126.2 -> azahar-2127.0.1
 azahar-2126.2 -> azahar-2127.1
-drawio-desktop-32.8.0 -> drawio-desktop-32.8.2
 bottles-67.7 -> bottles-67.8
 bottles-67.7 -> bottles-67.9
 bottles-67.7 -> bottles-67.10
@@ -19,3 +26,12 @@ cryptomator-1.19.2 -> cryptomator-1.19.5
 cryptomator-1.19.2 -> cryptomator-1.19.6
 cryptomator-1.19.2 -> cryptomator-1.19.7
 go-task-3.54.0 -> go-task-3.55.0
+intel-media-driver-nonfree-26.4.3 -> intel-media-driver-nonfree-26.4.4
+proton-vpn-gtk-app-4.20.0 -> proton-vpn-gtk-app-4.21.0
+intel-media-driver-nonfree-26.4.3 -> intel-media-driver-nonfree-26.4.4
+python3-proton-vpn-api-core-6.2.0 -> python3-proton-vpn-api-core-6.3.0
+
+Orphaned <orphan@voidlinux.org>
+-------------------------------
+
+discord-1.0.172 -> discord-1.0.173
