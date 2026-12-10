@@ -1,4 +1,4 @@
-Noid Updates for 2026-12-09 08:21 UTC
+Noid Updates for 2026-12-10 11:54 UTC
 =====================================
 
 Bnyro <bnyro@tutanota.com>
@@ -14,35 +14,43 @@ spotify-1.3.8.620.g39b276d5d7ac.amd64 -> spotify-1.3.12.2781.g1dd5c2566d12.amd64
 Naz <ndpm13@ch-naseem.com>
 --------------------------
 
-azahar-2126.2 -> azahar-2127.0
-azahar-2126.2 -> azahar-2127.0.1
-azahar-2126.2 -> azahar-2127.1
-beeper-4.3.386 -> beeper-4.3.412
-bottles-67.7 -> bottles-67.8
-bottles-67.7 -> bottles-67.9
-bottles-67.7 -> bottles-67.10
-bottles-67.7 -> bottles-67.11
-azaharplus-2126.2.A -> azaharplus-2127.1.A
+brave-browser-1.100.62 -> brave-browser-1.101.63
+brave-origin-1.100.62 -> brave-origin-1.101.63
 cryptomator-1.19.2 -> cryptomator-1.19.3
 cryptomator-1.19.2 -> cryptomator-1.19.4
 cryptomator-1.19.2 -> cryptomator-1.19.5
 cryptomator-1.19.2 -> cryptomator-1.19.6
 cryptomator-1.19.2 -> cryptomator-1.19.7
-intel-media-driver-nonfree-26.4.3 -> intel-media-driver-nonfree-26.4.4
-cinny-desktop-4.12.8 -> cinny-desktop-5.0.0
-cinny-desktop-4.12.8 -> cinny-desktop-5.0.1
-proton-vpn-gtk-app-4.20.0 -> proton-vpn-gtk-app-4.21.0
+librewolf-161.0-1 -> librewolf-162.0-1
 floorp-12.21.4 -> floorp-12.21.5
-noctalia-shell-5.6.0 -> noctalia-shell-5.7.0
+proton-vpn-gtk-app-4.20.0 -> proton-vpn-gtk-app-4.21.0
 go-task-3.54.0 -> go-task-3.55.0
 intel-media-driver-nonfree-26.4.3 -> intel-media-driver-nonfree-26.4.4
-python3-proton-vpn-api-core-6.2.0 -> python3-proton-vpn-api-core-6.3.0
 rustdesk-1.5.4 -> rustdesk-1.5.5
-helium-browser-0.22.7.1 -> helium-browser-0.23.0.1
+python3-proton-vpn-api-core-6.2.0 -> python3-proton-vpn-api-core-6.3.0
+ungoogled-chromium-158.0.8127.107-1 -> ungoogled-chromium-159.0.8154.58-1
 drawio-desktop-32.8.0 -> drawio-desktop-32.8.2
 drawio-desktop-32.8.0 -> drawio-desktop-32.8.3
+helium-browser-0.22.7.1 -> helium-browser-0.23.0.1
+helium-browser-0.22.7.1 -> helium-browser-0.23.1.1
+cinny-desktop-4.12.8 -> cinny-desktop-5.0.0
+cinny-desktop-4.12.8 -> cinny-desktop-5.0.1
+cinny-desktop-4.12.8 -> cinny-desktop-5.0.2
+azaharplus-2126.2.A -> azaharplus-2127.1.A
+noctalia-shell-5.6.0 -> noctalia-shell-5.7.0
+intel-media-driver-nonfree-26.4.3 -> intel-media-driver-nonfree-26.4.4
+bottles-67.7 -> bottles-67.8
+bottles-67.7 -> bottles-67.9
+bottles-67.7 -> bottles-67.10
+bottles-67.7 -> bottles-67.11
+brave-1.100.62 -> brave-1.101.63
+azahar-2126.2 -> azahar-2127.0
+azahar-2126.2 -> azahar-2127.0.1
+azahar-2126.2 -> azahar-2127.1
+beeper-4.3.386 -> beeper-4.3.412
+beeper-4.3.386 -> beeper-4.3.418
 
 Orphaned <orphan@voidlinux.org>
 -------------------------------
 
-discord-1.0.172 -> discord-1.0.173
+discord-1.0.172 -> discord-1.0.174
