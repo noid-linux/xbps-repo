@@ -1,11 +1,19 @@
-Noid Updates for 2026-12-15 17:25 UTC
+Noid Updates for 2026-12-16 10:29 UTC
 =====================================
 
 Naz <ndpm13@ch-naseem.com>
 --------------------------
 
+azahar-2126.2 -> azahar-2127.0
+azahar-2126.2 -> azahar-2127.0.1
+azahar-2126.2 -> azahar-2127.1
+azahar-2126.2 -> azahar-2127.1.1
+bottles-67.11 -> bottles-67.12
 azaharplus-2126.2.A -> azaharplus-2127.1.A
 boxbuddy-2.6.2 -> boxbuddy-2.6.3
+proton-vpn-gtk-app-4.21.0 -> proton-vpn-gtk-app-4.22.0
+megasync-6.7.1.0 -> megasync-7.0.0.3
+megasync-6.7.1.0 -> megasync-7.0.1.0
 drawio-desktop-32.8.0 -> drawio-desktop-32.8.2
 drawio-desktop-32.8.0 -> drawio-desktop-32.8.3
 drawio-desktop-32.8.0 -> drawio-desktop-32.8.8
@@ -14,21 +22,14 @@ cryptomator-1.19.2 -> cryptomator-1.19.4
 cryptomator-1.19.2 -> cryptomator-1.19.5
 cryptomator-1.19.2 -> cryptomator-1.19.6
 cryptomator-1.19.2 -> cryptomator-1.19.7
-go-task-3.54.0 -> go-task-3.55.0
-proton-vpn-gtk-app-4.21.0 -> proton-vpn-gtk-app-4.22.0
-ly-1.5.0 -> ly-1.5.1
+noctalia-shell-5.7.0 -> noctalia-shell-5.8.0
 tutanota-desktop-375.261202.1 -> tutanota-desktop-376.261210.1
+pelagica-desktop-4.17.0 -> pelagica-desktop-4.18.0
+go-task-3.54.0 -> go-task-3.55.0
 python3-proton-vpn-api-core-6.3.0 -> python3-proton-vpn-api-core-7.0.0
+ly-1.5.0 -> ly-1.5.1
 webapp-manager-1.4.9 -> webapp-manager-1.4.10
 thorium-browser-avx2-158.0.8127.41 -> thorium-browser-avx2-159.0.8154.74
-megasync-6.7.1.0 -> megasync-7.0.0.3
-noctalia-shell-5.7.0 -> noctalia-shell-5.8.0
-pelagica-desktop-4.17.0 -> pelagica-desktop-4.18.0
-bottles-67.11 -> bottles-67.12
-azahar-2126.2 -> azahar-2127.0
-azahar-2126.2 -> azahar-2127.0.1
-azahar-2126.2 -> azahar-2127.1
-azahar-2126.2 -> azahar-2127.1.1
 
 Orphaned <orphan@voidlinux.org>
 -------------------------------
