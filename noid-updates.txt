@@ -1,4 +1,4 @@
-Noid Updates for 2026-12-18 03:00 UTC
+Noid Updates for 2026-12-19 02:57 UTC
 =====================================
 
 Bnyro <bnyro@tutanota.com>
@@ -10,48 +10,72 @@ Naz <ndpm13@ch-naseem.com>
 --------------------------
 
 brave-browser-1.101.63 -> brave-browser-1.101.66
+brave-browser-1.101.63 -> brave-browser-1.101.67
+dgop-2.1.1 -> dgop-2.2.0
+dgop-2.1.1 -> dgop-2.2.1
+brave-origin-1.101.63 -> brave-origin-1.101.66
+brave-origin-1.101.63 -> brave-origin-1.101.67
+dsearch-2.1.1 -> dsearch-2.2.0
+dsearch-2.1.1 -> dsearch-2.2.1
 azahar-2126.2 -> azahar-2127.0
 azahar-2126.2 -> azahar-2127.0.1
 azahar-2126.2 -> azahar-2127.1
 azahar-2126.2 -> azahar-2127.1.1
-beeper-4.3.418 -> beeper-4.3.446
-dgop-2.1.1 -> dgop-2.2.0
-bottles-67.11 -> bottles-67.12
-brave-1.101.63 -> brave-1.101.66
-dsearch-2.1.1 -> dsearch-2.2.0
-azaharplus-2126.2.A -> azaharplus-2127.1.A
-dux-shell-niri-2.1.2 -> dux-shell-niri-2.2.0
-bitwarden-desktop-2026.11.1 -> bitwarden-desktop-2026.11.2
-boxbuddy-2.6.2 -> boxbuddy-2.6.3
-dms-shell-2.1.2 -> dms-shell-2.2.0
-dux-gop-2.1.1 -> dux-gop-2.2.0
-cinny-desktop-5.0.2 -> cinny-desktop-5.0.3
-dcal-2.1.2 -> dcal-2.2.0
-drawio-desktop-32.8.0 -> drawio-desktop-32.8.2
-drawio-desktop-32.8.0 -> drawio-desktop-32.8.3
-drawio-desktop-32.8.0 -> drawio-desktop-32.8.8
-dux-search-2.1.1 -> dux-search-2.2.0
-helium-browser-0.23.1.1 -> helium-browser-0.23.3.1
-proton-vpn-gtk-app-4.21.0 -> proton-vpn-gtk-app-4.22.0
-megasync-6.7.1.0 -> megasync-7.0.0.3
-megasync-6.7.1.0 -> megasync-7.0.1.0
-noctalia-shell-5.7.0 -> noctalia-shell-5.8.0
-ly-1.5.0 -> ly-1.5.1
-tutanota-desktop-375.261202.1 -> tutanota-desktop-376.261210.1
-tutanota-desktop-375.261202.1 -> tutanota-desktop-377.261215.0
-ungoogled-chromium-159.0.8154.58-1 -> ungoogled-chromium-159.0.8154.107-1
-ungoogled-chromium-159.0.8154.58-1 -> ungoogled-chromium-159.0.8154.112-1
-python3-proton-vpn-api-core-6.3.0 -> python3-proton-vpn-api-core-7.0.0
-webapp-manager-1.4.9 -> webapp-manager-1.4.10
-dms-shell-niri-2.1.2 -> dms-shell-niri-2.2.0
-dux-calendar-2.1.2 -> dux-calendar-2.2.0
-dux-shell-2.1.2 -> dux-shell-2.2.0
-floorp-12.21.5 -> floorp-12.21.6
-brave-origin-1.101.63 -> brave-origin-1.101.66
 cryptomator-1.19.2 -> cryptomator-1.19.3
 cryptomator-1.19.2 -> cryptomator-1.19.4
 cryptomator-1.19.2 -> cryptomator-1.19.5
 cryptomator-1.19.2 -> cryptomator-1.19.6
 cryptomator-1.19.2 -> cryptomator-1.19.7
 cryptomator-1.19.2 -> cryptomator-1.20.0
+dux-shell-niri-2.1.2 -> dux-shell-niri-2.2.0
+dux-shell-niri-2.1.2 -> dux-shell-niri-2.2.1
+beeper-4.3.418 -> beeper-4.3.446
+bottles-67.11 -> bottles-67.12
+dms-shell-niri-2.1.2 -> dms-shell-niri-2.2.0
+dms-shell-niri-2.1.2 -> dms-shell-niri-2.2.1
+azaharplus-2126.2.A -> azaharplus-2127.1.A
+brave-1.101.63 -> brave-1.101.66
+brave-1.101.63 -> brave-1.101.67
+dux-calendar-2.1.2 -> dux-calendar-2.2.0
+dux-calendar-2.1.2 -> dux-calendar-2.2.1
+bitwarden-desktop-2026.11.1 -> bitwarden-desktop-2026.11.2
+dux-shell-2.1.2 -> dux-shell-2.2.0
+dux-shell-2.1.2 -> dux-shell-2.2.1
+boxbuddy-2.6.2 -> boxbuddy-2.6.3
+floorp-12.21.5 -> floorp-12.21.6
+bun-1.4.5 -> bun-1.5
+bun-1.4.5 -> bun-1.5.0
+cinny-desktop-5.0.2 -> cinny-desktop-5.0.3
+dms-shell-2.1.2 -> dms-shell-2.2.0
+dms-shell-2.1.2 -> dms-shell-2.2.1
+dcal-2.1.2 -> dcal-2.2.0
+dcal-2.1.2 -> dcal-2.2.1
+dux-gop-2.1.1 -> dux-gop-2.2.0
+dux-gop-2.1.1 -> dux-gop-2.2.1
+drawio-desktop-32.8.0 -> drawio-desktop-32.8.2
+drawio-desktop-32.8.0 -> drawio-desktop-32.8.3
+drawio-desktop-32.8.0 -> drawio-desktop-32.8.8
+drawio-desktop-32.8.0 -> drawio-desktop-33.0.2
+drawio-desktop-32.8.0 -> drawio-desktop-33.0.3
+dux-search-2.1.1 -> dux-search-2.2.0
+dux-search-2.1.1 -> dux-search-2.2.1
+proton-vpn-gtk-app-4.21.0 -> proton-vpn-gtk-app-4.22.0
+helium-browser-0.23.1.1 -> helium-browser-0.23.3.1
+helium-browser-0.23.1.1 -> helium-browser-0.23.4.1
+megasync-6.7.1.0 -> megasync-7.0.0.3
+megasync-6.7.1.0 -> megasync-7.0.1.0
+tutanota-desktop-375.261202.1 -> tutanota-desktop-376.261210.1
+tutanota-desktop-375.261202.1 -> tutanota-desktop-377.261215.0
+noctalia-shell-5.7.0 -> noctalia-shell-5.8.0
+ly-1.5.0 -> ly-1.5.1
 thorium-browser-avx2-158.0.8127.41 -> thorium-browser-avx2-159.0.8154.74
+ungoogled-chromium-159.0.8154.58-1 -> ungoogled-chromium-159.0.8154.107-1
+ungoogled-chromium-159.0.8154.58-1 -> ungoogled-chromium-159.0.8154.112-1
+python3-proton-vpn-api-core-6.3.0 -> python3-proton-vpn-api-core-7.0.0
+zen-browser-1.26b -> zen-browser-1.27b
+webapp-manager-1.4.9 -> webapp-manager-1.4.10
+
+Orphaned <orphan@voidlinux.org>
+-------------------------------
+
+discord-1.0.175 -> discord-1.0.176
