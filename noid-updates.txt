@@ -1,4 +1,4 @@
-Noid Updates for 2027-01-01 04:27 UTC
+Noid Updates for 2027-01-02 03:56 UTC
 =====================================
 
 Naz <ndpm13@ch-naseem.com>
@@ -6,7 +6,6 @@ Naz <ndpm13@ch-naseem.com>
 
 brave-browser-1.101.67 -> brave-browser-1.101.68
 azaharplus-2126.2.A -> azaharplus-2127.1.A
-boxbuddy-2.6.2 -> boxbuddy-2.6.3
 clipcat-0.27.1 -> clipcat-0.28.0
 clipcat-0.27.1 -> clipcat-0.29.0
 clipcat-0.27.1 -> clipcat-0.29.1
@@ -20,24 +19,22 @@ clipcat-0.27.1 -> clipcat-0.34.0
 dgop-2.1.1 -> dgop-2.2.0
 dgop-2.1.1 -> dgop-2.2.1
 dgop-2.1.1 -> dgop-2.2.2
+boxbuddy-2.6.2 -> boxbuddy-2.6.3
+distrobox-1.8.2.6 -> distrobox-2.0.0
+distrobox-1.8.2.6 -> distrobox-2.0.1
+dsearch-2.1.1 -> dsearch-2.2.0
+dsearch-2.1.1 -> dsearch-2.2.1
+dsearch-2.1.1 -> dsearch-2.2.2
+dux-shell-niri-2.1.2 -> dux-shell-niri-2.2.0
+dux-shell-niri-2.1.2 -> dux-shell-niri-2.2.1
+dux-shell-niri-2.1.2 -> dux-shell-niri-2.2.2
+dcal-2.1.2 -> dcal-2.2.0
+dcal-2.1.2 -> dcal-2.2.1
+dcal-2.1.2 -> dcal-2.2.2
 azahar-2126.2 -> azahar-2127.0
 azahar-2126.2 -> azahar-2127.0.1
 azahar-2126.2 -> azahar-2127.1
 azahar-2126.2 -> azahar-2127.1.1
-distrobox-1.8.2.6 -> distrobox-2.0.0
-distrobox-1.8.2.6 -> distrobox-2.0.1
-beeper-4.3.446 -> beeper-4.3.448
-beeper-4.3.446 -> beeper-4.3.462
-dsearch-2.1.1 -> dsearch-2.2.0
-dsearch-2.1.1 -> dsearch-2.2.1
-dsearch-2.1.1 -> dsearch-2.2.2
-dcal-2.1.2 -> dcal-2.2.0
-dcal-2.1.2 -> dcal-2.2.1
-dcal-2.1.2 -> dcal-2.2.2
-bottles-67.12 -> bottles-67.13
-dux-shell-niri-2.1.2 -> dux-shell-niri-2.2.0
-dux-shell-niri-2.1.2 -> dux-shell-niri-2.2.1
-dux-shell-niri-2.1.2 -> dux-shell-niri-2.2.2
 drawio-desktop-32.8.0 -> drawio-desktop-32.8.2
 drawio-desktop-32.8.0 -> drawio-desktop-32.8.3
 drawio-desktop-32.8.0 -> drawio-desktop-32.8.8
@@ -47,51 +44,54 @@ drawio-desktop-32.8.0 -> drawio-desktop-33.0.6
 drawio-desktop-32.8.0 -> drawio-desktop-33.0.7
 drawio-desktop-32.8.0 -> drawio-desktop-33.0.8
 drawio-desktop-32.8.0 -> drawio-desktop-33.0.9
-brave-1.101.67 -> brave-1.101.68
+brave-origin-1.101.67 -> brave-origin-1.101.68
+beeper-4.3.446 -> beeper-4.3.448
+beeper-4.3.446 -> beeper-4.3.462
 dux-search-2.1.1 -> dux-search-2.2.0
 dux-search-2.1.1 -> dux-search-2.2.1
 dux-search-2.1.1 -> dux-search-2.2.2
-brave-origin-1.101.67 -> brave-origin-1.101.68
-dinit-0.23.0 -> dinit-0.23.1
-dms-shell-2.1.2 -> dms-shell-2.2.0
-dms-shell-2.1.2 -> dms-shell-2.2.1
-dms-shell-2.1.2 -> dms-shell-2.2.2
+bottles-67.12 -> bottles-67.13
 cryptomator-1.19.2 -> cryptomator-1.19.3
 cryptomator-1.19.2 -> cryptomator-1.19.4
 cryptomator-1.19.2 -> cryptomator-1.19.5
 cryptomator-1.19.2 -> cryptomator-1.19.6
 cryptomator-1.19.2 -> cryptomator-1.19.7
 cryptomator-1.19.2 -> cryptomator-1.20.0
-dux-gop-2.1.1 -> dux-gop-2.2.0
-dux-gop-2.1.1 -> dux-gop-2.2.1
-dux-gop-2.1.1 -> dux-gop-2.2.2
+brave-1.101.67 -> brave-1.101.68
 dms-shell-niri-2.1.2 -> dms-shell-niri-2.2.0
 dms-shell-niri-2.1.2 -> dms-shell-niri-2.2.1
 dms-shell-niri-2.1.2 -> dms-shell-niri-2.2.2
-fluffychat-2.11.6 -> fluffychat-2.12.0
-fluffychat-2.11.6 -> fluffychat-2.12.1
+dinit-0.23.0 -> dinit-0.23.1
 dux-calendar-2.1.2 -> dux-calendar-2.2.0
 dux-calendar-2.1.2 -> dux-calendar-2.2.1
 dux-calendar-2.1.2 -> dux-calendar-2.2.2
+dux-shell-2.1.2 -> dux-shell-2.2.0
+dux-shell-2.1.2 -> dux-shell-2.2.1
+dux-shell-2.1.2 -> dux-shell-2.2.2
+dms-shell-2.1.2 -> dms-shell-2.2.0
+dms-shell-2.1.2 -> dms-shell-2.2.1
+dms-shell-2.1.2 -> dms-shell-2.2.2
+dux-gop-2.1.1 -> dux-gop-2.2.0
+dux-gop-2.1.1 -> dux-gop-2.2.1
+dux-gop-2.1.1 -> dux-gop-2.2.2
+fluffychat-2.11.6 -> fluffychat-2.12.0
+fluffychat-2.11.6 -> fluffychat-2.12.1
+intel-media-driver-nonfree-26.4.4 -> intel-media-driver-nonfree-26.4.5
+intel-media-driver-nonfree-26.4.4 -> intel-media-driver-nonfree-26.4.6
 grayjay-25 -> grayjay-26
 grayjay-25 -> grayjay-27
 grayjay-25 -> grayjay-28
 grayjay-25 -> grayjay-29
-dux-shell-2.1.2 -> dux-shell-2.2.0
-dux-shell-2.1.2 -> dux-shell-2.2.1
-dux-shell-2.1.2 -> dux-shell-2.2.2
-intel-media-driver-nonfree-26.4.4 -> intel-media-driver-nonfree-26.4.5
-intel-media-driver-nonfree-26.4.4 -> intel-media-driver-nonfree-26.4.6
 intel-media-driver-nonfree-26.4.4 -> intel-media-driver-nonfree-26.4.5
 intel-media-driver-nonfree-26.4.4 -> intel-media-driver-nonfree-26.4.6
 obsidian-1.15.1 -> obsidian-1.16.2
 tsukimi-26.11.1 -> tsukimi-27.1.1
-pelagica-desktop-4.19.0 -> pelagica-desktop-4.20.0
 ungoogled-chromium-159.0.8154.58-1 -> ungoogled-chromium-159.0.8154.107-1
 ungoogled-chromium-159.0.8154.58-1 -> ungoogled-chromium-159.0.8154.112-1
+python3-patool-4.1.0 -> python3-patool-5.0.0
 zen-browser-1.27.1b -> zen-browser-1.27b
 zen-browser-1.27.1b -> zen-browser-1.28b
-python3-patool-4.1.0 -> python3-patool-5.0.0
+pelagica-desktop-4.19.0 -> pelagica-desktop-4.20.0
 yarr-2.9 -> yarr-3.0
 
 Orphaned <orphan@voidlinux.org>
